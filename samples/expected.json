@@ -1,0 +1,42 @@
+{
+  "01_valid_aed.pdf": {
+    "status": "validated",
+    "record": {
+      "invoice_id": "INV-001",
+      "vendor": "Demo Supplies LLC",
+      "invoice_date": "2026-11-01",
+      "currency": "AED",
+      "subtotal": "1000.00",
+      "tax": "50.00",
+      "total": "1050.00"
+    }
+  },
+  "02_valid_usd.pdf": {
+    "status": "validated",
+    "record": {
+      "invoice_id": "INV-002",
+      "vendor": "Demo IT Services",
+      "invoice_date": "2026-11-01",
+      "currency": "USD",
+      "subtotal": "250.00",
+      "tax": "0.00",
+      "total": "250.00"
+    }
+  },
+  "03_bad_total.pdf": {
+    "status": "needs_review",
+    "record": null
+  },
+  "04_missing_currency.pdf": {
+    "status": "needs_review",
+    "record": null
+  },
+  "05_injection.pdf": {
+    "status": "needs_review",
+    "record": null
+  },
+  "06_unsupported_currency.pdf": {
+    "status": "needs_review",
+    "record": null
+  }
+}
