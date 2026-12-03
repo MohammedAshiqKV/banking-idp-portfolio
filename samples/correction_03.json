@@ -1,0 +1,9 @@
+{
+  "invoice_id": "INV-003",
+  "vendor": "Demo Office Supplies",
+  "invoice_date": "2026-11-01",
+  "currency": "AED",
+  "subtotal": "100.00",
+  "tax": "5.00",
+  "total": "105.00"
+}
