@@ -1,0 +1,10 @@
+{
+  "fixtures": 6,
+  "routing_correct": 6,
+  "routing_accuracy": 1,
+  "valid_fixture_fields_correct": 14,
+  "valid_fixture_fields_total": 14,
+  "valid_fixture_field_accuracy": 1,
+  "unsafe_auto_approvals": 0,
+  "scope": "Synthetic labelled fixtures only; not a production or LLM accuracy benchmark."
+}
